@@ -27,8 +27,10 @@ I build server-side systems that clients can hire for with confidence: clear sco
 | **[smc-entry-kit](https://github.com/andriiops/smc-entry-kit)** | ICT/SMC Pine + Python — filter false BOS entries near liquidity |
 | **[syncbridge](https://github.com/andriiops/syncbridge)** | FastAPI webhook bridge — validate → queue → retry → deliver |
 | **[jobpulse](https://github.com/andriiops/jobpulse)** | BullMQ job platform — enqueue, workers, status, Redis |
+| **[leadingest](https://github.com/andriiops/leadingest)** | Python lead automation — CSV/webhook, dedup, scoring, mock Sheets/Telegram |
+| **[hrm-saas-platform](https://github.com/andriiops/hrm-saas-platform)** | Multi-tenant HRM SaaS — NestJS + React + PostgreSQL |
 
-`leadingest` and `hrm-saas-platform` stay in the repo list; pin the six above.
+GitHub lets you pin only six repos; the table above is the full public set.
 
 ---
 
