@@ -11,8 +11,8 @@ I build server-side systems that clients can hire for with confidence: clear sco
 | Area | Focus |
 |------|--------|
 | **Backend APIs** | NestJS, Node.js, PostgreSQL, Prisma, JWT, OpenAPI |
-| **Integrations** | Webhooks, retries, idempotency, payments, CRM/ERP sync |
-| **Automation** | Python pipelines, lead ingest, background jobs, Redis queues |
+| **Integrations** | Webhooks, retries, idempotency, card + crypto payments, CRM/ERP sync |
+| **Automation** | Python pipelines, lead ingest, background jobs, research backtests |
 | **Delivery** | Docker Compose demos, CI, runnable local setups |
 
 ---
@@ -23,10 +23,12 @@ I build server-side systems that clients can hire for with confidence: clear sco
 |------------|----------------------|
 | **[orderflow-api](https://github.com/andriiops/orderflow-api)** | Production-minded NestJS order API — JWT roles, Prisma, Swagger, Docker |
 | **[payrelay](https://github.com/andriiops/payrelay)** | Stripe webhook hub — signature verify, idempotency, merchant forward |
+| **[cryptogate](https://github.com/andriiops/cryptogate)** | Crypto invoices — HMAC IPN, confirmations, no double-credit |
+| **[smc-entry-kit](https://github.com/andriiops/smc-entry-kit)** | ICT/SMC Pine + Python — filter false BOS entries near liquidity |
 | **[syncbridge](https://github.com/andriiops/syncbridge)** | FastAPI webhook bridge — validate → queue → retry → deliver |
 | **[jobpulse](https://github.com/andriiops/jobpulse)** | BullMQ job platform — enqueue, workers, status, Redis |
-| **[leadingest](https://github.com/andriiops/leadingest)** | Python lead automation — CSV/webhook, dedup, scoring, export |
-| **[hrm-saas-platform](https://github.com/andriiops/hrm-saas-platform)** | Multi-tenant HRM SaaS — NestJS + React + PostgreSQL |
+
+`leadingest` and `hrm-saas-platform` stay in the repo list; pin the six above.
 
 ---
 
@@ -41,7 +43,7 @@ I build server-side systems that clients can hire for with confidence: clear sco
 
 ### Stack
 
-`NestJS` · `Node.js` · `TypeScript` · `Python` · `FastAPI` · `PostgreSQL` · `Prisma` · `Redis` · `BullMQ` · `Stripe` · `Docker` · `REST` · `Webhooks`
+`NestJS` · `Node.js` · `TypeScript` · `Python` · `FastAPI` · `PostgreSQL` · `Prisma` · `Redis` · `BullMQ` · `Stripe` · `Pine Script` · `Docker` · `REST` · `Webhooks`
 
 ---
 
